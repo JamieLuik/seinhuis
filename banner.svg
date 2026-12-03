@@ -3,11 +3,7 @@
   <rect width="1280" height="320" rx="16" fill="#ffffff"/>
   <path d="M0 236h1280v68a16 16 0 0 1-16 16H16A16 16 0 0 1 0 304z" fill="#ffc917"/>
   <!-- icoon: het Seinhuis-applicatielogo (favicon.svg) -->
-  <svg x="72" y="64" width="128" height="128" viewBox="0 0 40 40"><rect width="40" height="40" rx="8" fill="#ffc917"/>
-<g fill="none" stroke="#003082" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-<path d="M27.52 14.74A8 8 0 1 0 20 20A8 8 0 1 1 12.48 25.26"/>
-</g>
-<circle cx="20" cy="12" r="3" fill="#003082"/><circle cx="20" cy="28" r="3" fill="#003082"/></svg>
+  <svg x="72" y="64" width="128" height="128" viewBox="0 0 40 40"><path d="M40,8l0,24c0,4.415 -3.585,8 -8,8l-24,0c-4.415,0 -8,-3.585 -8,-8l0,-24c0,-4.415 3.585,-8 8,-8l24,0c4.415,0 8,3.585 8,8Z" style="fill:#ffc917;"/><g><path d="M28,15c0,0 0.004,-2.065 0.004,-3c0,-4.389 -3.611,-8 -8,-8c-4.389,0 -8,3.611 -8,8c0,4.387 3.609,7.998 7.996,8c4.387,0.002 7.996,3.613 7.996,8c0,4.389 -3.611,8 -8,8c-4.389,0 -8,-3.611 -8,-8c0,-0.935 0.004,-3 0.004,-3" style="fill:none;fill-rule:nonzero;stroke:#003082;stroke-width:3px;"/></g><circle cx="20" cy="12" r="3" style="fill:#003082;"/><circle cx="20" cy="28" r="3" style="fill:#003082;"/></svg>
   <text x="232" y="138" font-size="72" font-weight="700" fill="#003082" letter-spacing="-1">Seinhuis</text>
   <text x="234" y="186" font-size="28" fill="#5d6670">Seinen, dienstregelpunten en het NAVO-alfabet leren</text>
   <g font-size="22" font-weight="700" fill="#003082">
