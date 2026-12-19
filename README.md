@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jamieluik.github.io/seinhuis/"><img src="banner.svg" alt="Seinhuis – seinen, dienstregelpunten en het NAVO-alfabet leren" width="100%"></a>
+  <a href="https://jamieluik.github.io/seinhuis/"><img src="banner.svg" alt="Seinhuis – seinen, dienstregelpunten, NAVO-alfabet en VECOM" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,14 +8,14 @@
 
 ---
 
-**Seinhuis** is een webpagina om te leren en te oefenen met de seinen langs het Nederlandse spoor, de dienstregelpunten en baanvakken, en het NAVO-spellingsalfabet. Alles staat in één pagina: je hebt geen account of app nodig, en het werkt op de computer en op de telefoon.
+**Seinhuis** is een webpagina om te leren en te oefenen met de seinen langs het Nederlandse spoor, de dienstregelpunten en baanvakken, het NAVO-spellingsalfabet en veiligheidscommunicatie (VECOM). Alles staat in één pagina: je hebt geen account of app nodig, en het werkt op de computer en op de telefoon.
 
 ## Seinen
 
 - **Seinenboek:** alle seinen per sectie, met plaatje, betekenis, toelichting en een link naar de wettekst. Zoeken op nummer of tekst.
 - **Seinen Oefenen:** doornemen, multiple choice of flashcards, met een verslag als PDF.
 - **Seinenbouwer:** stel stap voor stap een sein samen en zie welk sein uit het Seinenboek erbij hoort. Exporteren als PNG.
-- **Rijden op Seinen Oefenen:** maak een rit met seinen en snelheidsborden en rijd hem sein voor sein. Deel een rit met de missiecode.
+- **Rijden op Seinen Oefenen:** maak een rit met seinen en snelheidsborden en rijd hem sein voor sein, eventueel met gedoofde en onjuiste seinen. Deel een rit met de missiecode.
 
 ## Dienstregelpunten
 
@@ -29,6 +29,14 @@
 
 - **Overzicht** van alle letters en hun woord.
 - **Letters Oefenen** en **Spellen Oefenen:** spel woorden en sporen, zoals 122AB.
+
+## VECOM
+
+- **Casusgenerator:** oefen veiligheidscommunicatie met de treindienstleider. Kies een type casus: European Instructions, Rangeren, Verstoringen of Alarmoproepen, of laat het programma kiezen.
+- **Casus met schets:** elke casus heeft een situatie en een schets van het spoor, met seinen, sporen en de route van de trein. De casus blijft bovenaan staan terwijl je door het gesprek gaat.
+- **Gesprek:** bericht voor bericht of in één keer, met desgewenst fouten van de treindienstleider die je moet herkennen.
+- **European Instruction-formulier:** na het gesprek het ingevulde formulier.
+- **Exporteer PDF:** de hele casus met schets en gesprek als PDF.
 
 ## Verder
 
