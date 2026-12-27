@@ -16,6 +16,7 @@
 - **Seinen Oefenen:** doornemen, multiple choice of flashcards, met een verslag als PDF.
 - **Seinenbouwer:** stel stap voor stap een sein samen en zie welk sein uit het Seinenboek erbij hoort. Exporteren als PNG.
 - **Rijden op Seinen Oefenen:** maak een rit met seinen en snelheidsborden en rijd hem sein voor sein, eventueel met gedoofde en onjuiste seinen. Deel een rit met de missiecode.
+- **Vertrekken Oefenen:** je staat stil en ziet het vorige en het volgende sein, of een vraagteken. Kies hoe je vertrekt: met welke snelheid, op zicht, of eerst de treindienstleider bellen. Met een overzicht van je antwoorden.
 
 ## Dienstregelpunten
 
@@ -33,6 +34,7 @@
 ## VECOM
 
 - **Casusgenerator:** oefen veiligheidscommunicatie met de treindienstleider. Kies een type casus: European Instructions, Rangeren, Verstoringen of Alarmoproepen, of laat het programma kiezen.
+- **Casuscode:** elke casus heeft een code van zes letters en drie cijfers, zoals KTVMRB-061. Deel de code om precies dezelfde casus te openen.
 - **Casus met schets:** elke casus heeft een situatie en een schets van het spoor, met seinen, sporen en de route van de trein. De casus blijft bovenaan staan terwijl je door het gesprek gaat.
 - **Gesprek:** bericht voor bericht of in één keer, met desgewenst fouten van de treindienstleider die je moet herkennen.
 - **European Instruction-formulier:** na het gesprek het ingevulde formulier.
