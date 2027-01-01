@@ -48,5 +48,5 @@
 ---
 
 <p align="center">
-  <sub>Seinhuis © 2026 Jamie Luik · Toelichting © 2023 NS</sub>
+  <sub>Seinhuis © 2027 Jamie Luik · Toelichting © 2023 NS</sub>
 </p>
